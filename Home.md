@@ -183,6 +183,7 @@ Power：Research projects and classes</p>
 
 ##Gantt chart
 [Gantt chart](https://we.tl/t-CHMut3ftXz)
+[our Gantt chart](https://github.com/kengbaoduiyou/group-6)
 
 
 
